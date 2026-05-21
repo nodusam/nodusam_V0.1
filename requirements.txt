@@ -1,0 +1,6 @@
+streamlit
+feedparser
+pandas
+finance-datareader
+requests
+beautifulsoup4
